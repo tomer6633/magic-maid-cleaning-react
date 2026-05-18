@@ -1,0 +1,25 @@
+export const business = {
+  name: "Magic Maid Cleaning",
+  tagline: "A Cleaner Home. Like Magic.",
+  subtagline: "Chatham's trusted residential cleaning service. Thorough, reliable and locally owned — for years.",
+  phone: "+15193510131",
+  phoneDisplay: "📞 519-351-0131",
+  city: "Chatham, ON",
+  address: "995 Richmond St, Chatham, ON N7M 5J5",
+  instagram: "",
+  facebook: "",
+  hours: "Mon–Sat: 7am – 5pm",
+  rating: "4.5",
+  reviewCount: "50+",
+  services: [
+    { id: "regular-cleaning", name: "Regular House Cleaning", description: "Weekly, bi-weekly or monthly recurring cleans. We learn your home and maintain it to the same high standard every visit.", image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", price: "From $120" },
+    { id: "deep-clean", name: "Deep Clean", description: "A top-to-bottom thorough clean of your entire home. Perfect for first-time clients, seasonal cleans or when you need a full reset.", image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80", price: "From $200" },
+    { id: "move-in-out", name: "Move In / Move Out", description: "Leave it spotless for the next owners — or arrive to a sparkling clean new home. We handle every corner, appliance and fixture.", image: "https://images.unsplash.com/photo-1521334884684-d80222895322?w=800&q=80", price: "From $250" },
+    { id: "post-construction", name: "Post-Construction Clean", description: "Remove dust, debris and construction residue safely and thoroughly. We leave your newly renovated space ready to enjoy.", image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80", price: "Quote Based" },
+  ],
+  reviews: [
+    { name: "Sandra K.", text: "I have had Magic Maid clean my home for several years. I have always been very satisfied with their services. They do a thorough job every time.", rating: 5 },
+    { name: "Dave M.", text: "Extremely reliable and professional. Our house looks amazing after every visit. Would highly recommend them to anyone in Chatham.", rating: 5 },
+    { name: "Lynn P.", text: "The move-out clean they did was absolutely incredible. The new owners were blown away. Worth every penny!", rating: 5 },
+  ],
+}
